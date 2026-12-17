@@ -23,7 +23,7 @@ export default function AnnonceForm({ action, annonce }: AnnonceFormProps) {
         <textarea name="content" defaultValue={annonce?.content} required />
       </label>
       <label className="flex flex-col gap-1 font-bold">
-        Prix de l'article
+        Prix de l&apos;article
         <input
           type="number"
           name="pages"
