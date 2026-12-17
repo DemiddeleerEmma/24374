@@ -26,7 +26,7 @@ export default function AnnonceForm({ action, annonce }: AnnonceFormProps) {
         Prix de l&apos;article
         <input
           type="number"
-          name="pages"
+          name="price"
           min={1}
           defaultValue={annonce?.price}
           required

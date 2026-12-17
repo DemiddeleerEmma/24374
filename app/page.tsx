@@ -10,12 +10,6 @@ export default async function AnnoncesPage() {
     <>
       <div className="my-4 flex items-center justify-between">
         <PageTitle>Annonce</PageTitle>
-        <Link
-          href="/listings/new"
-          className="rounded bg-emerald-600 px-4 py-2 text-white hover:bg-emerald-700"
-        >
-          Nouvelle annonce
-        </Link>
       </div>
       <ul className="flex flex-col gap-4">
         {annonces.map((annonce) => (
@@ -32,7 +26,7 @@ export default async function AnnoncesPage() {
               Publié le <DateTime value={annonce.date} />
             </p>
             <p className="my-2">{annonce.content}</p>
-            <p className="my-2">{annonce.price}</p>
+            <p className="my-2">prix de départ:{annonce.price}€</p>
 
             <Link
               href={`/listings/${annonce.id}/edit`}
